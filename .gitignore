@@ -1,0 +1,20 @@
+# Lingkungan virtual (Virtual Environments)
+venv/
+env/
+.env/
+.venv/
+
+# File cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# File sistem (Windows/macOS)
+.DS_Store
+Thumbs.db
+
+# Konfigurasi lokal VS Code (opsional, tapi disarankan)
+.vscode/
